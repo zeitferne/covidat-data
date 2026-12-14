@@ -1,13 +1,9 @@
-Server: openresty/1.31.1.1
-Date: Sun, 13 Dec 2026 06:52:53 GMT
-Content-Length: 12084
+Server: nginx
+Date: Mon, 14 Dec 2026 07:03:55 GMT
+Content-Type: image/jpeg
+Content-Length: 4317247
+Last-Modified: Sun, 13 Dec 2026 18:00:04 GMT
 Connection: close
-Content-Type: text/html
-X-Content-Type-Options: nosniff
-Referrer-Policy: strict-origin-when-cross-origin
-X-Frame-Options: SAMEORIGIN
-Content-Security-Policy: script-src 'nonce-/aQwZHKXtz4L3AkwX9REyA==';
- style-src 'nonce-/aQwZHKXtz4L3AkwX9REyA=='; frame-ancestors 'self'
-Cache-Control: private, no-cache, no-store, must-revalidate, max-age=0
-cf-edge-cache: no-cache
+ETag: "6b1edd24-41e03f"
+Accept-Ranges: bytes
 
