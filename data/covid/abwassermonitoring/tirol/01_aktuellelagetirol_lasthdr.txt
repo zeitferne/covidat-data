@@ -1,9 +1,15 @@
 Server: nginx
-Date: Sat, 19 Dec 2026 20:19:31 GMT
-Content-Type: image/jpeg
-Content-Length: 4369014
-Last-Modified: Sat, 19 Dec 2026 18:00:03 GMT
+Date: Sun, 20 Dec 2026 20:36:08 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 11958
 Connection: close
-ETag: "6b26c623-42aa76"
-Accept-Ranges: bytes
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: default-src 'none';
+ script-src 'nonce-RMSngYTP2XVnWrgJaJ6EQA==';
+ style-src 'nonce-RMSngYTP2XVnWrgJaJ6EQA=='; img-src data:;
+ connect-src 'self'; base-uri 'none'; frame-ancestors 'self'
+Cache-Control: private, no-cache, no-store, must-revalidate, max-age=0
+cf-edge-cache: no-cache
 
