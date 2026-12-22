@@ -1,27 +1,27 @@
 Connection: close
-Content-Length: 20493
+Content-Length: 20538
 Cache-Control: max-age=300
 Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline';
  sandbox
 Content-Type: text/plain; charset=utf-8
-ETag: "939c60c46205459e0df9e64c71394a7a78132b12d1626cc9dfa10dc43325815b"
+ETag: "ab68f451605f5404806f9e992d2007d0599eac61b1e2eb178b1d6bc26fe1e037"
 Strict-Transport-Security: max-age=31536000
 X-Content-Type-Options: nosniff
 X-Frame-Options: deny
 X-XSS-Protection: 1; mode=block
-X-GitHub-Request-Id: 3878:2115C3:7676D2:8E9FA1:6B2AB3C6
-x-github-edge-region: iad
+X-GitHub-Request-Id: B7EE:302A33:3A0F9:FB497:6B2AECBD
+x-github-edge-region: westus2
 Accept-Ranges: bytes
-Date: Tue, 22 Dec 2026 17:30:47 GMT
+Date: Tue, 22 Dec 2026 22:08:53 GMT
 Via: 1.1 varnish
-X-Served-By: cache-dfw-kdfw8210045-DFW
-X-Cache: MISS
+X-Served-By: cache-bfi-krnt7300075-BFI
+X-Cache: HIT
 X-Cache-Hits: 0
-X-Timer: S1797960647.119735,VS0,VE78
+X-Timer: S1797977334.816852,VS0,VE93
 Vary: Authorization,Accept-Encoding
 Access-Control-Allow-Origin: *
 Cross-Origin-Resource-Policy: cross-origin
-X-Fastly-Request-ID: 2f9c28bfef5bae873cd1b7c39cfd5c9a99936587
-Expires: Tue, 22 Dec 2026 17:35:47 GMT
+X-Fastly-Request-ID: 10e2474833c63093b1f71d6565d62b7b90de3bd5
+Expires: Tue, 22 Dec 2026 22:13:53 GMT
 Source-Age: 0
 
