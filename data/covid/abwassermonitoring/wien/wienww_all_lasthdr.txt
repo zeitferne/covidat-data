@@ -1,0 +1,11 @@
+Date: Fri, 25 Dec 2026 10:46:31 GMT
+Content-Type: application/json;charset=utf-8
+Content-Length: 24131
+X-STDPORTAL-TXID: 114630$14v1zh@wien
+Etag: W/"5e43-/qKD8t8zgcvntksbj+1I8UeA2+E"
+Cache-Control: must-revalidate
+Access-Control-Allow-Origin: *
+vary: accept-encoding
+Strict-Transport-Security: max-age=15552000
+Connection: close
+
