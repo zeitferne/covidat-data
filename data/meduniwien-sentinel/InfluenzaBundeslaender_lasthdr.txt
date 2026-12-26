@@ -1,0 +1,14 @@
+Date: Sat, 26 Dec 2026 10:17:01 GMT
+Server: Apache
+Last-Modified: Fri, 18 Dec 2026 14:56:30 GMT
+Accept-Ranges: bytes
+Content-Length: 135518
+Cache-Control: max-age=2592000
+Expires: Mon, 25 Jan 2027 10:17:01 GMT
+Vary: Accept-Encoding
+X-Content-Type-Options: nosniff
+Content-Security-Policy: default-src 'self'; script-src 'none';
+ style-src 'none'; object-src 'none';
+Connection: close
+Content-Type: image/svg+xml
+

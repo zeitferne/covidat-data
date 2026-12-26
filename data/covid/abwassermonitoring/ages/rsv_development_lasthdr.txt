@@ -1,0 +1,11 @@
+Date: Sat, 26 Dec 2026 10:16:50 GMT
+Server: Apache
+Strict-Transport-Security: max-age=63072000
+X-Powered-By: Shiny Server
+x-content-type-options: nosniff
+content-type: application/json
+last-modified: Tue, 22 Dec 2026 09:14:57 GMT
+content-length: 474123
+Vary: Accept-Encoding
+Connection: close
+
