@@ -1,8 +1,8 @@
-Date: Fri, 25 Dec 2026 10:46:31 GMT
+Date: Wed, 30 Dec 2026 22:48:21 GMT
 Content-Type: application/json;charset=utf-8
-Content-Length: 24131
-X-STDPORTAL-TXID: 114630$14v1zh@wien
-Etag: W/"5e43-/qKD8t8zgcvntksbj+1I8UeA2+E"
+Content-Length: 24203
+X-STDPORTAL-TXID: 234820$qfpn@wien
+Etag: W/"5e8b-gw6bkSrUnwDsOMy7EU+DTuUB6X8"
 Cache-Control: must-revalidate
 Access-Control-Allow-Origin: *
 vary: accept-encoding
