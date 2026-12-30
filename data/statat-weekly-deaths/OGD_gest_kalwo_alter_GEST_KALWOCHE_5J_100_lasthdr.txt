@@ -2,22 +2,22 @@ Content-Security-Policy: default-src 'self' *.statistik.at *.local
  *.statcube.at 'unsafe-inline';
  script-src 'self' 'unsafe-inline' 'unsafe-eval' *.statistik.at *.statcube.at
  *.local; img-src 'self' data: *
-Set-Cookie: JSESSIONID=21BC142ADB61D9F23880D38728618552;
+Set-Cookie: JSESSIONID=E9B92FE427EFC319A526B5CABFABEE9E;
  Path=/data.statistik.gv.at; HttpOnly
 Content-Type: text/csv;charset=UTF-8
-Date: Thu, 26 Nov 2026 11:18:23 GMT
+Date: Wed, 30 Dec 2026 10:56:02 GMT
 Connection: close
 Set-Cookie: 
- statistik_cookie=!XhMh2p4m1zSfFLrluJ8SdfLV2E7TbsC5u9kykEacuCG9fNpxvW643dxd6xRVhKW90OYI4ypslOJWootPqQCd8fbwsSNlDKQyOZTJ2Z1Z4sQ=;
- expires=Thu, 26-Nov-2026 11:21:23 GMT; path=/; Httponly; Secure
+ statistik_cookie=!MErHz1Isg9qRQZDU2/3LyoFFivzSKtlhpU2ap07cnVGQ09wjskndyW3Dn00ILeIMxgvOvJSCo5WQeYyhIQQk/DHM6xC7zslsGA86qxocmmE=;
+ expires=Wed, 30-Dec-2026 10:59:02 GMT; path=/; Httponly; Secure
 Set-Cookie: 
- f5avraaaaaaaaaaaaaaaa_session_=PJONGOLFLHDHEBLDIHBNDFOLAKIMIBDKMLNBGMPKKGGMJGDJFNIIJCOJFOIIKFIKNDODEEEOEFCFFJFFJJOAMKKNDBHIONPLPNAIKFPHCMIMAGINDOHPMIPIKIBCLNGA;
+ f5avraaaaaaaaaaaaaaaa_session_=NINMDCDPEMDDCMJCBKIKGALEFJFCHOPKIABLJMKGGIHNNECNPFBJNKAIMLJEIIFFFFKDKKDIHCNKJICIOJEAEMKEPOKPAHCANKIKOGNCCGDLBHBFJJEJDFPODKCODJLJ;
  HttpOnly; secure;
 Set-Cookie: 
- TS017b3bc9=012bdc7728d89d1bdae5e748ca6594d30556582b054c851e9658b4a0845d4120d8d94091bccf1f58f862cc1d365bd539f2e50c9fb5756f6e41adaeea407bbb2f925349375ce9c6085f899e706cc7bd826e3f267c90;
+ TS017b3bc9=012bdc7728e6d5397eb88b45c5cecf94133ecb403c9ca94d33b72e763f2626ec910e478f1ba5238e09964aaaed58445ac4bcb175c6b8b508a552b6b6d546774e280269d1f617159f9bcb6d15593a6ea826a08cc127;
  Path=/; Secure; HttpOnly
 Set-Cookie: 
- TS0138c0d8=012bdc77283f0bd804e23b374716f2795ad8d8a4ed4c851e9658b4a0845d4120d8d94091bc6311f1a3becf0c0b5095726f5a2e5a0e5a22414ed6af7e3a98468e5dc63e69aa;
+ TS0138c0d8=012bdc77288c9f7c5778ee62a5a48b017b0e8d67229ca94d33b72e763f2626ec910e478f1b0c9b9ee85feca5f53249fd31ffbd58aad52338d6c71d9e1dd2d7f3eb99aa956f;
  path=/data.statistik.gv.at; HttpOnly; Secure
 Transfer-Encoding: chunked
 

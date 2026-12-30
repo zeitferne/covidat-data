@@ -2,23 +2,23 @@ Content-Security-Policy: default-src 'self' *.statistik.at *.local
  *.statcube.at 'unsafe-inline';
  script-src 'self' 'unsafe-inline' 'unsafe-eval' *.statistik.at *.statcube.at
  *.local; img-src 'self' data: *
-Set-Cookie: JSESSIONID=BE8A17AB3528E17DED7B480D75DB2984;
+Set-Cookie: JSESSIONID=86F93A64CAE9F9D2F37F5E033DDCF00A;
  Path=/data.statistik.gv.at; HttpOnly
 vary: accept-encoding
 Content-Type: application/json;charset=UTF-8
 Content-Length: 4210
-Date: Thu, 26 Nov 2026 11:18:22 GMT
+Date: Wed, 30 Dec 2026 10:56:02 GMT
 Connection: close
 Set-Cookie: 
- statistik_cookie=!x4bIkfXBWMOodu/luJ8SdfLV2E7TboveBYZAK68O54Wa3EDJ+eAWsnf8TELLlcMNAivSEGZX/3ZQj1iXjlU08uG7iTZrvzQWaL1uz0PYGN8=;
- expires=Thu, 26-Nov-2026 11:21:22 GMT; path=/; Httponly; Secure
+ statistik_cookie=!RfxDOOyf5XYAgNHU2/3LyoFFivzSKkXOFndYHqPQ42ypH14tjUjVcOKft4VnFuTBm31QpAtvTVWwknizY512h7+f6k/OQ+gzbR18vL6htWI=;
+ expires=Wed, 30-Dec-2026 10:59:02 GMT; path=/; Httponly; Secure
 Set-Cookie: 
- f5avraaaaaaaaaaaaaaaa_session_=DILDGMHELJEJANICMIBOCBIOJILAJHLGKOGDFOFPMKBIBDOIPNIDKOKDHNNAGAKLOICDGKPDDFEKJDBNGOEAJPJNDBEAPHAPMIBDIMFNDCFPGIIBEINIKMDKPMMMKKKO;
+ f5avraaaaaaaaaaaaaaaa_session_=KHOKOPCAIJLFGNGCPPNAKMFNBDJGFOPHEDAACBOOEONJAGDJBEFELLMHLJBFICIHBDODGBLOHCFFPOANFAJAPALCPOLDALLDJMOIGGOECCNADKMIBILBDLPCJPHIGDID;
  HttpOnly; secure;
 Set-Cookie: 
- TS017b3bc9=012bdc7728fb02c7d87d992f7286b6b1ce7b64d1377bb7d858f9622928ae48df3b047e170e2c89f3ded323c178a4548fa8e1b8eab96520a2925820ef6662652d32c0c4b4e49cb7b63b3a687cfc0c6bd1448a3b2eee;
+ TS017b3bc9=012bdc7728bc8508a1b5ecdf011d02776758b1c060af8e553284b2986d594999fcb74f091b8dcbe450f088e63d1a501a56dc41eba4af4f84be2abb02629db92334483e072a7fa07385a0a96e795a02b1f79067d7c5;
  Path=/; Secure; HttpOnly
 Set-Cookie: 
- TS0138c0d8=012bdc7728f6a261864ded8740d90816e21de764b57bb7d858f9622928ae48df3b047e170e7c692162f3522803d5f6f9cf072ed5919dfed3920ad8c79a7a9360fd2ec73e37;
+ TS0138c0d8=012bdc7728b69930b5ee0daafed34dbea2578cd8d1af8e553284b2986d594999fcb74f091bc832b0a81b4d0cc2e0f3eb97008b7ea07678ae274879dc464c0412a0a1bd3d02;
  path=/data.statistik.gv.at; HttpOnly; Secure
 
